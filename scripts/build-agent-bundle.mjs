@@ -86,6 +86,12 @@ Start by reading \`.fsda/architecture/getting-started.md\` for the core principl
 - \`.fsda/architecture/conventions/\` — Coding standards, commit conventions, and naming/file organization rules.
 - \`.fsda/architecture/guides/\` — Development workflow, sequence decision guide, testing strategy, anti-patterns, and CLI tooling.
 - \`.fsda/architecture/packages/\` — Shared workspace package conventions (\`app_core\`, \`app_l10n\`, \`app_ui\`).
+
+## CLI Tooling Reference (\`fsda_cli\` v2.0.0)
+If \`.fsda/cli/\` is present in this workspace, read \`.fsda/cli/README.md\` before running any \`fsda\` command or writing YAML plans:
+- \`.fsda/cli/getting-started.md\` — End-to-end workspace & feature scaffolding workflows (Imperative, Declarative, and Batch modes).
+- \`.fsda/cli/commands/\` — Exact flags, options, and examples for \`gen\`, \`gen-model\`, \`gen-sequence\`, \`gen-logic\`, \`gen-ui\`, \`compose\`, \`reg\`, \`plan\`, \`apply\`, \`run\`, \`drb\`, and \`fix-import\`.
+- If \`.fsda/cli/\` is not installed, run \`fsda <command> --help\` to verify exact command options before execution.
 `;
 
   fs.writeFileSync(path.join(BUNDLE_DIR, 'AGENTS.md'), agentsMdContent, 'utf8');
