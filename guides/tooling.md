@@ -1,41 +1,40 @@
 # Tooling
 
-This document describes the tooling direction in FSDA.
+This document describes the official tooling ecosystem for Feature Slice Driven Architecture (FSDA).
 
 ## Status
 
-FSDA tooling is still under development.
+**FSDA CLI (`fsda_cli`) is available.**
 
-Final shape is not fixed yet, including flow, delivery model, and implementation form.
+The tooling is officially delivered as an open-source, CLI-based scaffolding and workflow automation tool published on [pub.dev](https://pub.dev/packages/fsda_cli) under the BSD-3-Clause license.
 
-## Current Direction
+## Core Capabilities
 
-In general, tooling is aimed to help with:
+FSDA CLI enforces architectural consistency across workspaces by automating:
 
-* layer, sequence, and feature-slice rules
-* naming conventions
-* dependency rules
-* manual review of structure and flow
-* dependency rule validation
-* code generation or template application
-* repeated workflow automation
+* **Workspace & Layer Scaffolding:** Generates standardized monorepo workspaces, apps, modules, and feature slices.
+* **Naming & Structure Conventions:** Enforces `snake_case` naming, barrel exports, and file organization across domain, data, and presentation layers.
+* **Sequence & Logic Generation:** Scaffolds end-to-end data-to-domain sequences, state management logic (BLoC/Cubit, Riverpod, Provider/GetX), and UI templates.
+* **Dependency & Package Synchronization:** Manages centralized package versions (`.fsda/config.yaml`) and dependency injection wiring across modules and apps.
 
-## Current Expectation
+## Generation Workflows
 
-While tooling is not final, implementation still relies on:
+FSDA CLI v2.0.0 supports three complementary workflows depending on your team's preference:
 
-* sequence pattern
-* layer, sequence, and feature-slice rules
-* naming conventions
-* dependency rules
-* manual review of structure and flow
+1. **Imperative Mode** — Execute direct terminal commands (`fsda gen`, `fsda compose`, `gen-model`, `gen-sequence`, `gen-logic`, `gen-ui`) for fast, on-the-fly scaffolding.
+2. **Declarative Mode** — Define workspace, module, feature, and UI blueprints as structured YAML plans under `.fsda/plans/` and apply them via `fsda plan` and `fsda apply`.
+3. **Batch Mode** — Write and edit sequences of CLI commands in `.fsda/run.sh`, then execute them sequentially in a single step using `fsda run`.
 
-In other words, current documentation remains the main source of truth until tooling fully matures.
+## Role of Architecture Documentation
 
-## Non-Final Decisions
+While FSDA CLI automates boilerplate generation, structural wiring, and naming conventions, **architecture documentation remains the source of truth** for:
 
-Some open decisions:
+* designing business logic and domain boundaries
+* choosing appropriate sequence patterns for each use case
+* reviewing architectural trade-offs and custom UI compositions
 
-* whether tooling will be CLI-based
-* whether tooling will be free, paid, or hybrid
-* how far automation should control scaffold, validation, and generation
+## Resources
+
+* **Package:** [fsda_cli on pub.dev](https://pub.dev/packages/fsda_cli)
+* **CLI Documentation:** [FSDA CLI Docs](https://flutterdelux.github.io/fsda_cli/)
+* **Source Repository:** [Github](https://github.com/flutterdelux/fsda_cli)

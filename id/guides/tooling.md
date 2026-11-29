@@ -1,40 +1,40 @@
 # Tooling
 
-Dokumen ini menjelaskan arah tooling pada FSDA.
+Dokumen ini menjelaskan ekosistem *tooling* resmi untuk Feature Slice Driven Architecture (FSDA).
 
 ## Status
 
-Tooling FSDA saat ini masih berada pada tahap development.
+**FSDA CLI (`fsda_cli`) sudah tersedia.**
 
-Bentuk akhirnya belum dipatok, baik dari sisi flow, delivery model, maupun bentuk implementasinya.
+*Tooling* ini dirilis secara resmi sebagai alat *scaffolding* dan otomatisasi alur kerja berbasis CLI (*open-source*) yang dipublikasikan di [pub.dev](https://pub.dev) di bawah lisensi BSD-3-Clause.
 
-## Current Direction
+## Kemampuan Utama
 
-Secara umum, tooling diarahkan untuk membantu:
+FSDA CLI menjaga konsistensi arsitektur di seluruh *workspace* dengan mengotomatisasi:
 
-* scaffolding module, feature, dan slice
-* validasi naming dan structure
-* validasi dependency rules
-* code generation atau template application
-* automation workflow yang berulang
+* **Scaffolding Workspace & Layer:** Menghasilkan *workspace* monorepo, aplikasi, modul, dan *feature slice* secara terstandar.
+* **Konvensi Penamaan & Struktur:** Menegakkan penamaan `snake_case`, *barrel export*, serta organisasi file di seluruh lapisan *domain*, *data*, dan *presentation*.
+* **Generasi Sequence & Logic:** Membuat kerangka *sequence* *end-to-end* dari *data* ke *domain*, logika manajemen *state* (BLoC/Cubit, Riverpod, Provider/GetX), serta template UI.
+* **Sinkronisasi Dependensi & Paket:** Mengelola versi paket secara terpusat (`.fsda/config.yaml`) serta menghubungkan *dependency injection* di seluruh modul dan aplikasi.
 
-## Current Expectation
+## Alur Kerja Generasi (Generation Workflows)
 
-Selama tooling belum final, implementasi tetap mengandalkan:
+FSDA CLI v2.0.0 mendukung tiga alur kerja yang saling melengkapi sesuai preferensi tim Anda:
 
-* aturan tiap layer
-* sequence pattern
-* aturan slice fitur
-* naming conventions
-* dependency rules
-* review manual terhadap structure dan flow
+1. **Mode Imperatif (Imperative Mode)** — Menjalankan perintah terminal secara langsung (`fsda gen`, `fsda compose`, `gen-model`, `gen-sequence`, `gen-logic`, `gen-ui`) untuk *scaffolding* cepat di tempat.
+2. **Mode Deklaratif (Declarative Mode)** — Mendefinisikan cetak biru (*blueprint*) *workspace*, modul, fitur, dan UI dalam format rencana YAML terstruktur di bawah `.fsda/plans/`, lalu menerapkannya menggunakan `fsda plan` dan `fsda apply`.
+3. **Mode Batch (Batch Mode)** — Menulis dan menyunting rangkaian perintah CLI di dalam `.fsda/run.sh`, lalu mengeksekusinya secara berurutan dalam satu langkah menggunakan `fsda run`.
 
-Dengan kata lain, dokumentasi saat ini tetap menjadi source utama sampai tooling benar-benar matang.
+## Peran Dokumentasi Arsitektur
 
-## Non-Final Decisions
+Meskipun FSDA CLI mengotomatisasi pembuatan *boilerplate*, penyambungan struktur, dan konvensi penamaan, **dokumentasi arsitektur tetap menjadi sumber kebenaran utama (*source of truth*)** untuk:
 
-Beberapa hal yang masih terbuka:
+* merancang logika bisnis dan batasan *domain*
+* memilih pola *sequence* yang tepat untuk setiap kasus penggunaan
+* meninjau kompromi arsitektur (*trade-offs*) dan komposisi UI kustom
 
-* apakah tooling akan berbentuk CLI
-* apakah tooling akan gratis, berbayar, atau kombinasi keduanya
-* seberapa jauh automation akan mengatur scaffold, validation, dan generation
+## Sumber Daya
+
+* **Package:** [fsda_cli on pub.dev](https://pub.dev/packages/fsda_cli)
+* **CLI Documentation:** [FSDA CLI Docs](https://flutterdelux.github.io/fsda_cli/)
+* **Source Repository:** [Github](https://github.com/flutterdelux/fsda_cli)

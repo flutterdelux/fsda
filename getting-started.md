@@ -47,23 +47,6 @@ Then continue with supporting documents:
 * [Anti-Patterns](/guides/anti-patterns)
 * [Tooling](/guides/tooling)
 
-## Getting Started Paths (Wikuy)
+## Quick Started
 
-For practical end-to-end onboarding, follow the manual path:
-
-1. [Manual E2E (without FSDA CLI)](/getting-started-wikuy)
-
-For CLI installation, commands, and workflows, see the dedicated [FSDA CLI documentation](https://flutterdelux.github.io/fsda_cli/).
-
-The manual guide targets:
-
-* Workspace: `Wikuy`
-* App: `wikuy`
-* Module: `travel`
-* Feature: `destination`
-* Logic slice: `list`
-* UI slice: `list`
-* Use Case sequence: async return (`ReturnUseCase<List<DestinationEntity>>`)
-* UI: `lsv`
-* Main page class: `DestinationListPage`
-* API source: `GET /destinations`
+For practical end-to-end onboarding, follow the [Quick Started FSDA CLI](https://flutterdelux.github.io/fsda_cli/docs/getting-started) 

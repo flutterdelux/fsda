@@ -25,25 +25,28 @@ Tujuan utamanya adalah:
 
 Sebelum mulai mengembangkan fitur, baca dokumentasi dengan urutan berikut:
 
-1. [architecture/architecture.md](architecture/architecture.md)
-2. [architecture/principles.md](architecture/principles.md)
-3. [architecture/structure.md](architecture/structure.md)
-4. [architecture/dependency-rules.md](architecture/dependency-rules.md)
-5. [architecture/sequence-pattern.md](architecture/sequence-pattern.md)
-6. [conventions/naming-conventions.md](conventions/naming-conventions.md)
-7. [architecture/layers/domain-layer.md](architecture/layers/domain-layer.md)
-8. [architecture/layers/data-layer.md](architecture/layers/data-layer.md)
-9. [architecture/layers/logic-layer.md](architecture/layers/logic-layer.md)
-10. [architecture/layers/ui-layer.md](architecture/layers/ui-layer.md)
-11. [architecture/layers/app.md](architecture/layers/app.md)
-12. [guides/development-workflow.md](guides/development-workflow.md)
-13. [architecture/structure-example.md](architecture/structure-example.md)
+1. [Architecture Overview](/id/architecture/architecture)
+2. [Principles](/id/architecture/principles)
+3. [Structure](/id/architecture/structure)
+4. [Dependency Rules](/id/architecture/dependency-rules)
+5. [Sequence Pattern](/id/architecture/sequence-pattern)
+6. [Naming Conventions](/id/conventions/naming-conventions)
+7. [Domain Layer](/id/architecture/layers/domain-layer)
+8. [Data Layer](/id/architecture/layers/data-layer)
+9. [Logic Layer](/id/architecture/layers/logic-layer)
+10. [UI Layer](/id/architecture/layers/ui-layer)
+11. [App Layer](/id/architecture/layers/app)
+12. [Development Workflow](/id/guides/development-workflow)
+13. [Structure Example](/id/architecture/structure-example)
 
 Lanjutkan dengan dokumen pendukung berikut:
 
-* [Foundations](architecture/foundations.md)
-* [Sequence Decision Guide](guides/sequence-decision-guide.md)
-* [Testing Strategy](guides/testing-strategy.md)
-* [Anti-Patterns](guides/anti-patterns.md)
-* [Tooling](guides/tooling.md)
+* [Foundations](/id/architecture/foundations)
+* [Sequence Decision Guide](/id/guides/sequence-decision-guide)
+* [Testing Strategy](/id/guides/testing-strategy)
+* [Anti-Patterns](/id/guides/anti-patterns)
+* [Tooling](/id/guides/tooling)
 
+## Quick Start
+
+Untuk panduan praktik *end-to-end*, ikuti [Quick Started FSDA CLI](https://github.io).
