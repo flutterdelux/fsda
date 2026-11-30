@@ -4,7 +4,7 @@ This workspace follows **Feature Slice Driven Architecture (FSDA)** and uses **`
 
 ## Critical Guardrails (Always Enforce)
 1. **Strict `snake_case`:** All apps, modules, features, folders, and Dart files must use `snake_case`.
-2. **Layer Isolation:** `domain` must never import `data`, `logic`, `ui`, or Flutter widgets. `ui` must only interact with `logic` and `domain`.
+2. **Layer Isolation:** `domain` must never import `data`, `logic`, `ui`, or Flutter widgets.
 3. **CLI-First Generation:** Prefer `fsda_cli` commands (`fsda gen`, `fsda apply`, `fsda run`, `fsda compose`, `fsda drb`, `fsda fix-import`) over manually creating boilerplate files.
 
 ## Architecture Specifications
